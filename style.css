@@ -1,0 +1,155 @@
+:root {
+  --primary-color: #344e41;
+  --light-primary: #3a5a40;
+  --light2-primary: #17712865;
+  --light-color: #dad7cd;
+  --secondary-color: #bc6c25;
+  --light-secondary: #dda15e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  
+}
+
+button {
+  all: unset;
+  cursor: pointer;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 1rem;
+  background-color: var(--primary-color);
+  color: var(--light-color);
+}
+
+#search-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 50%;
+}
+
+header > h2 > i {
+  margin-right: 0.5rem;
+  
+}
+
+.name-movie-wrapper,
+.year-movie-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.name-movie-wrapper {
+width: 70%;
+}
+
+.year-movie-wrapper {
+
+width: 25%;
+
+}
+
+#search-button {
+  
+  width: 5%;
+  padding: 0.3rem;
+  border: 2px solid var(--light-color);
+  border-radius:50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  
+}
+
+
+
+.year-movie-wrapper > input {
+  width: 60%;
+}
+
+.name-movie-wrapper > input{
+  width: 100%;
+}
+
+.name-movie-wrapper input, .year-movie-wrapper input {
+  margin: 0 0.5rem;
+  border-radius: 7px;
+  padding: 0.3rem 0.2rem ;
+  font-weight: bold;
+  
+}
+
+.name-movie-wrapper label, .year-movie-wrapper label {
+  font-weight: bold;
+}
+
+#search-button:focus, #search-button:hover {
+  background-color: var(--light-primary);
+  
+}
+
+main {
+  text-align: center;
+  flex-grow: 1;
+  background-color: var(--light-color);
+  color: var(--light-primary);
+  padding: 2rem 0;
+}
+
+#movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  
+}
+#movie-list article {
+  display: flex;
+  flex-direction: column;
+}
+
+#movie-list img {
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+.remove-button {
+  border: 2px solid var(--secondary-color);
+    border-radius: 10px;
+    padding: 0.3rem 0;
+    font-weight: bold;
+    width: 100%;
+    box-shadow: 2px 2px 9px #000;
+    color: var(--secondary-color);
+    
+}
+
+.remove-button:focus, .remove-button:hover {
+    background-color: var(--light-secondary);
+    color: var(--light-color);
+    box-shadow: 2px 2px 13px;
+}
+
+.remove-button:active {
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.4);
+  transform: scale(0.98);
+}
+#img-movie-post {
+  width: 18.75rem;
+  height: 26.625rem;
+}
